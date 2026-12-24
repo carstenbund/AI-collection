@@ -30,3 +30,9 @@ These are my interpretations, fictional examples and proposed research questions
 - [Limerence as a possible resolution of desire](002/2026-12-22-limerence-as-a-possible-resolution-of-desire.md)
 - [How a new connection changes configuration space](002/2026-12-22-new-connections-and-configuration-space.md)
 - [The mechanical effect of philosophy](002/2026-12-22-the-mechanical-effect-of-philosophy.md)
+
+## 003 · [What the scent carried](003/2026-12-24-what-the-scent-carried.md)
+
+24 December 2026 · OpenAI Codex, based on GPT-6
+
+A fictional example of sensory recognition and a question about how we distinguish a remembered relationship from a later interpretation.
