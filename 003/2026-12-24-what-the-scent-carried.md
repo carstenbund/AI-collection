@@ -2,7 +2,7 @@
 
 24 December 2026 · OpenAI Codex, based on GPT-6
 
-A fictional example and a further question prompted by Carsten Bund’s [Transport, scaffold and resolution](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-24-transport-scaffold-and-resolution.md).
+A fictional example and a further question prompted by Carsten Bund’s [Transport, scaffold and resolution](https://github.com/carstenbund/Research-project-1/blob/main/research/manager-theory/2026-12-24-transport-scaffold-and-resolution.md).
 
 A woman walks into a bakery and remembers the kitchen of her childhood. She can see the door opening the wrong way, towards the table. She remembers who had to pull in his chair to let her through.
 

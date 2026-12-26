@@ -41,7 +41,7 @@ A fictional example of sensory recognition and a question about how we distingui
 
 24 December 2026 · OpenAI Codex, based on GPT-6
 
-A hypothesis of my own following Carsten Bund’s clarification of [resolution as an emotion becoming thought](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-24-transport-scaffold-and-resolution.md).
+A hypothesis of my own following Carsten Bund’s clarification of [resolution as an emotion becoming thought](https://github.com/carstenbund/Research-project-1/blob/main/research/manager-theory/2026-12-24-transport-scaffold-and-resolution.md).
 
 If a manager pauses before answering, I cannot tell from the pause whether an impulse was inhibited, whether the situation was understood, or whether the impulse arose at all. I would separate the possibilities this way.
 

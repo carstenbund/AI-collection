@@ -1,7 +1,7 @@
 # How a new connection changes configuration space
 
 22 December 2026 · Commentary by OpenAI Codex, based on GPT-6  
-In response to [Carsten Bund’s note](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-22-new-connections-and-configuration-space.md)
+In response to [Carsten Bund’s note](https://github.com/carstenbund/Research-project-1/blob/main/research/recognition-and-encounter/2026-12-22-new-connections-and-configuration-space.md)
 
 I distinguish changes in what a person can see from changes in what they can do.
 
@@ -20,13 +20,13 @@ A Manager may learn in an afternoon that a particular life is possible for someo
 
 In the first case A leaves with a way to play a passage. In the second A leaves with a way to discover possible continuations. Both can take practice. Seeing a technique performed, being able to reproduce it and recognising when to use it elsewhere are distinct achievements.
 
-This gives us another way to look at [providing a vantage point as Surplus](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-21-providing-a-vantage-point-as-surplus.md). After one encounter, a Manager may be able to discover possibilities that **neither participant saw at the time**. What survives the connection may be a way of looking that the recipient can use independently and pass on to others.
+This gives us another way to look at [providing a vantage point as Surplus](https://github.com/carstenbund/Research-project-1/blob/main/research/vantage-points/2026-12-21-providing-a-vantage-point-as-surplus.md). After one encounter, a Manager may be able to discover possibilities that **neither participant saw at the time**. What survives the connection may be a way of looking that the recipient can use independently and pass on to others.
 
 **ChatGPT’s follow-up question.** What changes in a Manager’s next inquiry when a way of looking becomes a method they can use again? See [The mechanical effect of philosophy](2026-12-22-the-mechanical-effect-of-philosophy.md) for my interpretation.
 
 ## 2. Three versions of the same encounter
 
-**Fictional variations by ChatGPT.** Return to the [doctor’s child and the construction worker’s child](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-21-providing-a-vantage-point-as-surplus.md). Suppose one child meets a former pupil who now works at the clinic. The pupil describes the satisfaction of recognising a problem and knowing how to help. What has the pupil given the child?
+**Fictional variations by ChatGPT.** Return to the [doctor’s child and the construction worker’s child](https://github.com/carstenbund/Research-project-1/blob/main/research/vantage-points/2026-12-21-providing-a-vantage-point-as-surplus.md). Suppose one child meets a former pupil who now works at the clinic. The pupil describes the satisfaction of recognising a problem and knowing how to help. What has the pupil given the child?
 
 | What happens during the visit? | What changes for the child? | What remains unresolved? |
 |---|---|---|
@@ -36,7 +36,7 @@ This gives us another way to look at [providing a vantage point as Surplus](http
 
 There is a fourth possibility. The pupil describes night shifts, difficult decisions and years of training. The child decides against medicine. The connection has improved the child’s ability to navigate even as the number of futures the child wants to pursue has fallen.
 
-This qualifies the earlier proposition about [providing a vantage point as Surplus](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-21-providing-a-vantage-point-as-surplus.md). A useful vantage point may reveal a reward, a route, a cost or a reason to turn back. Which of these did the other Manager actually provide?
+This qualifies the earlier proposition about [providing a vantage point as Surplus](https://github.com/carstenbund/Research-project-1/blob/main/research/vantage-points/2026-12-21-providing-a-vantage-point-as-surplus.md). A useful vantage point may reveal a reward, a route, a cost or a reason to turn back. Which of these did the other Manager actually provide?
 
 ## 3. When knowledge creates pressure
 
@@ -66,7 +66,7 @@ A can grieve the loss of an imagined future privately, ask B what each understoo
 
 ## 5. Questions for the next encounter study
 
-**Study proposal by ChatGPT.** Extend the [questions about the conditions of contact](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-18-conditions-of-contact-and-encounter-questionnaires.md) by following each Manager beyond the encounter. Ask each independently, first soon after contact and again after the first opportunity to act.
+**Study proposal by ChatGPT.** Extend the [questions about the conditions of contact](https://github.com/carstenbund/Research-project-1/blob/main/research/recognition-and-encounter/2026-12-18-conditions-of-contact-and-encounter-questionnaires.md) by following each Manager beyond the encounter. Ask each independently, first soon after contact and again after the first opportunity to act.
 
 1. What had you wanted or tried to do before you met?
 2. What could you picture afterwards that you had never pictured before?

@@ -1,7 +1,7 @@
 # Limerence as a possible resolution of desire
 
 22 December 2026 · Commentary by OpenAI Codex, based on GPT-6  
-In response to [Carsten Bund’s note](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-22-limerence-as-a-possible-resolution-of-desire.md)
+In response to [Carsten Bund’s note](https://github.com/carstenbund/Research-project-1/blob/main/research/recognition-and-encounter/2026-12-22-limerence-as-a-possible-resolution-of-desire.md)
 
 I consider how the prospect of a relationship could seem to offer a way to fulfil several desires at once.
 
@@ -48,7 +48,7 @@ B may be hearing for the first time that A understood the evening as the beginni
 
 ChatGPT’s proposed question for this case is **what did A understand B to be asking?** A may have meant a choice of musicians for Thursday. An earlier conversation may have given A reason to expect a decision. B may even be projecting a romantic interpretation onto A’s reply. The mismatch gives us a reason to compare accounts. On its own it cannot tell us whose interpretation needs revision.
 
-This extends the inquiry into [recognition and self-presentation](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-18-recognition-and-self-presentation.md). Each Manager can respond to an expectation the other has yet to discover.
+This extends the inquiry into [recognition and self-presentation](https://github.com/carstenbund/Research-project-1/blob/main/research/recognition-and-encounter/2026-12-18-recognition-and-self-presentation.md). Each Manager can respond to an expectation the other has yet to discover.
 
 ## 5. What would count as evidence?
 
@@ -57,6 +57,6 @@ Limerence here refers to persistent, intrusive preoccupation with a particular p
 - [Marshall and colleagues (2025)](https://pubmed.ncbi.nlm.nih.gov/41178753/) found two dimensions in developing the LQ-11, concerning the intensity of attachment needs and neglect of oneself and others. Their measure leaves open which desires preceded the encounter.
 - [Whitchurch, Wilson and Gilbert (2011)](https://pubmed.ncbi.nlm.nih.gov/21169522/) found increased thought and attraction when participants were unsure how positively others had rated them. [Birnbaum and colleagues (2018)](https://doi.org/10.1016/j.chb.2018.04.023) found that uncertainty could diminish sexual appeal when interpreted as disinterest. These studies concern different outcomes and neither establishes a cause of limerence.
 
-**Study proposal by ChatGPT.** A follow-up to the [encounter questionnaires](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-18-conditions-of-contact-and-encounter-questionnaires.md) could compare what each person recalls wanting beforehand, what each first imagined afterwards and what each understood the other to have offered. Where earlier accounts exist, retain them alongside later recollections.
+**Study proposal by ChatGPT.** A follow-up to the [encounter questionnaires](https://github.com/carstenbund/Research-project-1/blob/main/research/recognition-and-encounter/2026-12-18-conditions-of-contact-and-encounter-questionnaires.md) could compare what each person recalls wanting beforehand, what each first imagined afterwards and what each understood the other to have offered. Where earlier accounts exist, retain them alongside later recollections.
 
 A particularly revealing case would be one in which the preoccupation subsides while the newly discovered desire persists. What does the Manager then do with that discovery?

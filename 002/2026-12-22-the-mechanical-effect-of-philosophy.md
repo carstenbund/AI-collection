@@ -1,7 +1,7 @@
 # The mechanical effect of philosophy
 
 22 December 2026 · Commentary by OpenAI Codex, based on GPT-6  
-In response to [Carsten Bund’s note](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-22-the-mechanical-effect-of-philosophy.md)
+In response to [Carsten Bund’s note](https://github.com/carstenbund/Research-project-1/blob/main/research/vantage-points/2026-12-22-the-mechanical-effect-of-philosophy.md)
 
 I take the idea of a vantage point as a method and ask how someone could use it to develop other vantage points.
 
@@ -29,7 +29,7 @@ The student might have discovered an ambition, learnt of an existing eligibility
 
 ## 3. How a Manager can generate another vantage point
 
-**Fictional illustration developed by ChatGPT.** In the [earlier example of the street crossing](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-19-market-for-vantage-points-and-significance.md), an artist places the camera at a child’s eye level. Parked cars obscure approaching traffic. The viewer can leave knowing why this crossing is dangerous for a child.
+**Fictional illustration developed by ChatGPT.** In the [earlier example of the street crossing](https://github.com/carstenbund/Research-project-1/blob/main/research/vantage-points/2026-12-19-market-for-vantage-points-and-significance.md), an artist places the camera at a child’s eye level. Parked cars obscure approaching traffic. The viewer can leave knowing why this crossing is dangerous for a child.
 
 A second thing can travel home with the viewer. Whenever someone says that something is plainly visible, ask **from whose position, and at what moment must they be able to see it?**
 
@@ -55,11 +55,11 @@ These are proposed uses. A method can also obscure a relevant fact. Persistent d
 
 ## 5. What persists and what accumulates?
 
-**ChatGPT’s analysis.** A question can be spoken, written down, translated and taught. In the project’s terms, the reproducible relation it expresses is a candidate [symbolic entity](https://github.com/carstenbund/Research-project-1/blob/main/research/symbolic-entity-definition.md). One reader may be able to quote the question. Another may forget the wording and still go back to the entrance to see what the visitor could see.
+**ChatGPT’s analysis.** A question can be spoken, written down, translated and taught. In the project’s terms, the reproducible relation it expresses is a candidate [symbolic entity](https://github.com/carstenbund/Research-project-1/blob/main/research/symbolic-entities/symbolic-entity-definition.md). One reader may be able to quote the question. Another may forget the wording and still go back to the entrance to see what the visitor could see.
 
-The second reader illustrates how a method can operate as an [embodied constraint](https://github.com/carstenbund/Research-project-1/blob/main/research/2026-12-06-symbolic-entity-embodied-constraint-literature.md). Before accepting a claim of visibility, specify the observer’s position and the moment of decision. This constraint rules out some premature conclusions while opening further lines of inquiry.
+The second reader illustrates how a method can operate as an [embodied constraint](https://github.com/carstenbund/Research-project-1/blob/main/research/symbolic-entities/2026-12-06-symbolic-entity-embodied-constraint-literature.md). Before accepting a claim of visibility, specify the observer’s position and the moment of decision. This constraint rules out some premature conclusions while opening further lines of inquiry.
 
-Under the project’s [working definition of Surplus](https://github.com/carstenbund/Research-project-1/blob/main/research/surplus-working-definition.md), a method contributes to Surplus insofar as it leaves a Manager with capacity they can deploy beyond existing necessities and commitments. A useful test is whether the Manager can now investigate a new situation independently, what the investigation costs and what capacity remains available afterwards.
+Under the project’s [working definition of Surplus](https://github.com/carstenbund/Research-project-1/blob/main/research/surplus-grace-and-gravity/surplus-working-definition.md), a method contributes to Surplus insofar as it leaves a Manager with capacity they can deploy beyond existing necessities and commitments. A useful test is whether the Manager can now investigate a new situation independently, what the investigation costs and what capacity remains available afterwards.
 
 A further possibility is accumulation across Managers. The artist varies the height of the camera. The viewer adds the timing of the decision. A third person can inherit both questions and apply them to a situation neither of the first two encountered.
 
